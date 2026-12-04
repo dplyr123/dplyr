@@ -1,0 +1,12 @@
+Package: statistik1
+Type: Package
+Title: Swedish Statistics Study Reference
+Version: 0.1.0
+Authors@R: person("Study", "Maintainer", email = "maintainer@example.org", role = c("aut", "cre"))
+Description: A Swedish-language study reference for introductory statistics,
+    including formulas, annotated R examples, method selection and
+    interpretation templates. The reference can be opened or searched locally.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.6.0)
+Imports: utils
