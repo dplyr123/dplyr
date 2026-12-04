@@ -1,4 +1,4 @@
-# statistik1
+# dplyr
 
 Svenskt studieuppslagsverk för Statistik 1, del 2 (2ST135).
 Hela originalfilen ligger i `inst/extdata/Statistik_1_del_2_Uppslagsverk.R`.
